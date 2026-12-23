@@ -1,7 +1,7 @@
-
 from fastapi.testclient import TestClient
 
-from app.main import app
+from app import __version__
+from app.main import SERVICE_NAME, app
 
 client = TestClient(app)
 
@@ -10,7 +10,11 @@ def test_root_endpoint():
     response = client.get("/")
 
     assert response.status_code == 200
-    assert response.json()["project"] == "CloudDeploy"
+    data = response.json()
+    assert data["project"] == "CloudDeploy"
+    assert data["message"] == "Containerized CI/CD Deployment Platform"
+    assert data["status"] == "running"
+    assert "environment" in data
 
 
 def test_health_endpoint():
@@ -24,4 +28,14 @@ def test_version_endpoint():
     response = client.get("/version")
 
     assert response.status_code == 200
-    assert response.json()["version"] == "0.1.2"
+    assert response.json() == {
+        "version": __version__,
+        "service": SERVICE_NAME,
+    }
+
+
+def test_openapi_version_matches_package():
+    response = client.get("/openapi.json")
+
+    assert response.status_code == 200
+    assert response.json()["info"]["version"] == __version__
