@@ -70,7 +70,7 @@ flowchart TD
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/nismanual/CloudDeploy.git
+git clone https://github.com/ayusmandas2026/CloudDeploy.git
 cd CloudDeploy
 ```
 
@@ -155,8 +155,8 @@ CloudDeploy/
 
 The following links demonstrate the CI/CD workflow, container image publishing, and live deployment.
 
-- **CI/CD Pipeline:** [GitHub Actions](https://github.com/nismanual/CloudDeploy/actions)
-- **Docker Image Registry:** [GitHub Container Registry (GHCR)](https://github.com/nismanual/CloudDeploy/pkgs/container/clouddeploy)
+- **CI/CD Pipeline:** [GitHub Actions](https://github.com/ayusmandas2026/CloudDeploy/actions)
+- **Docker Image Registry:** [GitHub Container Registry (GHCR)](https://github.com/ayusmandas2026/CloudDeploy/pkgs/container/clouddeploy)
 - **Live Application:** [CloudDeploy API](http://43.204.232.40/)
 - **Health Check:** [API Health Endpoint](http://43.204.232.40/health)
 - **API Documentation:** [Interactive Swagger UI](http://43.204.232.40/docs)
@@ -179,9 +179,9 @@ The following links demonstrate the CI/CD workflow, container image publishing, 
 
 ## Author
 
-**Nisigandha Mallick**
+**ayusmandas2026**
 
-GitHub: [@nismanual](https://github.com/nismanual)
+GitHub: [@ayusmandas2026](https://github.com/ayusmandas2026)
 
 ---
 
