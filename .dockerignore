@@ -7,8 +7,11 @@
 __pycache__
 *.py[cod]
 .env
+.env.example
 .vscode
+docs
 tests
+compose.yaml
 requirements-dev.txt
 pyproject.toml
 README.md
