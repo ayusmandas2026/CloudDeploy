@@ -1,0 +1,13 @@
+services:
+  clouddeploy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: clouddeploy:local
+    container_name: clouddeploy
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      SERVICE_NAME: ${SERVICE_NAME:-clouddeploy-api}
+    restart: unless-stopped
