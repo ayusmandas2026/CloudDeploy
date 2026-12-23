@@ -1,9 +1,14 @@
 .venv
+.venv*
 .git
+.github
 .pytest_cache
+.ruff_cache
 __pycache__
 *.py[cod]
 .env
 .vscode
 tests
+requirements-dev.txt
+pyproject.toml
 README.md

@@ -95,7 +95,7 @@ source .venv/bin/activate
 Install the required packages:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 ```
 
 ### 3. Start the application
@@ -111,9 +111,10 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 - Version: http://127.0.0.1:8000/version
 - API documentation: http://127.0.0.1:8000/docs
 
-### 5. Run tests
+### 5. Lint and run tests
 
 ```bash
+ruff check .
 pytest -v
 ```
 
@@ -144,7 +145,9 @@ CloudDeploy/
 ├── tests/
 ├── Dockerfile
 ├── .dockerignore
+├── pyproject.toml
 ├── requirements.txt
+├── requirements-dev.txt
 └── README.md
 ```
 
